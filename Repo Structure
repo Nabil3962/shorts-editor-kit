@@ -1,0 +1,22 @@
+shorts-editor-kit/
+  README.md
+  LICENSE
+  CLAUDE.md
+  .gitignore
+  .env.example
+  package.json
+  setup.sh
+  setup.ps1
+  input/.gitkeep
+  output/.gitkeep
+  assets/.gitkeep
+  scripts/transcribe.py
+  scripts/fetch_broll.mjs
+  scripts/render.mjs
+  src/index.ts
+  src/Root.tsx
+  src/ShortVideo.tsx
+  src/Captions.tsx
+  src/types.ts
+  remotion.config.ts
+  tsconfig.json
