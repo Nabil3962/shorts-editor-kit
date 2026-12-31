@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+set -e
+
+command -v node >/dev/null || { echo "Install Node.js 18+ first"; exit 1; }
+command -v python3 >/dev/null || { echo "Install Python 3.9+ first"; exit 1; }
+command -v ffmpeg >/dev/null || { echo "Install FFmpeg first"; exit 1; }
+
+npm install
+python3 -m venv .venv
+. .venv/bin/activate
+pip install faster-whisper
+
+[ -f .env ] || cp .env.example .env
+echo "Setup done. Add your API keys to .env, then open Claude Code in this folder."
