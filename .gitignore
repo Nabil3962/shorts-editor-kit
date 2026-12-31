@@ -1,0 +1,11 @@
+node_modules/
+output/*
+!output/.gitkeep
+input/*
+!input/.gitkeep
+assets/*
+!assets/.gitkeep
+.env
+*.log
+__pycache__/
+.venv/
